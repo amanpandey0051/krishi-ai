@@ -1,0 +1,20 @@
+Source Title: ICAR-IIWBR Crop Protection Advisory: Wheat Rusts Management
+Source URL: https://iiwbr.icar.gov.in/wheat-rust-management
+Crop: wheat
+Disease: Yellow rust
+Published Date: 2025-01-20
+Page: 8
+
+Yellow (Stripe) Rust of Wheat (Puccinia striiformis)
+Identification and Symptoms:
+Yellow rust appears as small, yellow-to-orange powdery pustules arranged in distinct longitudinal parallel stripes along the leaf veins. When rubbed between fingers, yellow powdery urediniospores stain the skin. Cool temperatures (10°C to 18°C) with morning dew or winter rain promote rapid stripe rust epidemics.
+
+Non-Chemical & Cultural Management:
+1. Cultivate rust-resistant wheat varieties recommended for your agro-climatic zone.
+2. Avoid excessive nitrogenous fertilizer (urea) application, which produces succulent foliage highly susceptible to rust.
+3. Regularly scout fields from tillering to boot stage, especially shaded areas near trees or bunds where dew persists longer.
+4. Destroy volunteer wheat plants and grassy weed hosts during the off-season.
+
+Chemical Management & Safety (Approved Guidance):
+- If yellow rust pustules appear on >5% of plants before flowering, apply a foliar spray of Propiconazole 25% EC @ 1.0 ml per liter of water (500 ml in 500 liters of water per hectare).
+- Pre-Harvest Interval (PHI): 30 days. Do not apply after grain filling stage. Use standard personal protective equipment (PPE) and consult local agriculture extension officers.

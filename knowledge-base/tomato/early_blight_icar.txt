@@ -1,0 +1,22 @@
+Source Title: ICAR-IIVR Technical Bulletin: Integrated Disease Management in Tomato
+Source URL: https://iivr.icar.gov.in/publications/tomato-idm-guide
+Crop: tomato
+Disease: Early blight
+Published Date: 2024-06-15
+Page: 12
+
+Early Blight of Tomato (Alternaria solani)
+Identification and Symptoms:
+Early blight typically appears first on older, lower leaves as small dark brown to black circular spots. As spots enlarge, concentric target-like rings become visible inside the lesions, surrounded by a narrow yellow chlorotic halo. Severe infection causes leaf yellowing, defoliation, and sunscald on exposed fruit. Warm temperatures (24°C to 29°C) coupled with high relative humidity, heavy dew, or intermittent rainfall favor rapid disease development.
+
+Non-Chemical & Cultural Management:
+1. Prune and destroy infected lower leaves immediately upon spotting initial concentric lesions to reduce inoculum spread.
+2. Avoid overhead sprinkler irrigation; use drip or furrow irrigation to keep foliage dry.
+3. Stake tomato plants to improve air circulation within the canopy and reduce leaf wetness duration.
+4. Practice a 2-to-3-year crop rotation with non-solanaceous crops (avoid potato, brinjal, or chilli in the same plot).
+5. Use certified disease-free seeds and resistant hybrids recommended by the local Krishi Vigyan Kendra (KVK).
+
+Chemical Management & Safety (Approved Guidance):
+- For preventive or early-stage management where cultural steps are insufficient, foliar spray of Mancozeb 75% WP @ 2.0 g per liter of water or Chlorothalonil 75% WP @ 2.0 g per liter of water is recommended at 10-to-14-day intervals depending on weather pressure.
+- Maintain a minimum Pre-Harvest Interval (PHI) of 7 days for Mancozeb on tomato.
+- Wear protective gloves, mask, and eye protection during mixing and spraying. Do not spray during high wind or peak midday heat. Consult the local KVK officer before repeating applications.

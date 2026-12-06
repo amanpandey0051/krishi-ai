@@ -1,0 +1,21 @@
+Source Title: ICAR-CPRI Advisory Bulletin: Management of Late Blight in Potato
+Source URL: https://cpri.icar.gov.in/advisory/potato-late-blight
+Crop: potato
+Disease: Late blight
+Published Date: 2024-11-10
+Page: 5
+
+Late Blight of Potato (Phytophthora infestans)
+Identification and Symptoms:
+Late blight manifests as water-soaked, pale-green to dark-brown irregular lesions on leaf tips and margins. During cool (10°C to 20°C), cloudy, and humid (>85% RH) weather, a delicate white cottony fungal growth (sporangiophores) is visible on the underside of lesions, especially in early morning hours. Under favorable weather, entire fields can collapse within 5 to 7 days.
+
+Non-Chemical & Cultural Management:
+1. Destroy cull piles and volunteer potato plants before planting.
+2. Perform proper earthing-up (hilling) of ridges to prevent zoospores from washing down into developing tubers.
+3. Stop irrigation immediately if cloudy, cool, and humid conditions persist.
+4. Remove and bury isolated infected plants early before sporulation spreads.
+
+Chemical Management & Safety (Approved Guidance):
+- Prophylactic spray before disease onset: Mancozeb 75% WP @ 2.0 g/liter of water (1000 g in 500 liters water/ha).
+- Upon first appearance of blight symptoms under high-humidity weather: Cymoxanil 8% + Mancozeb 64% WP @ 2.5 g/liter of water, followed by a second spray after 10 days if weather remains conducive.
+- Pre-Harvest Interval (PHI): 14 days before harvest. Always follow product label instructions and verify local KVK advisories.
